@@ -1,0 +1,4 @@
+hf_cache/
+*.wav
+__pycache__/
+.ipynb_checkpoints/
